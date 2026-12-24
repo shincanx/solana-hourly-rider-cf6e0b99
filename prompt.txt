@@ -1,0 +1,1 @@
+Build an hourly Solana trading bot for the Dec 23 challenge
